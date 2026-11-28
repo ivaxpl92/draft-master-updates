@@ -1,7 +1,7 @@
 {
-  "version": "1.1.4",
-  "notes": "Tryb Live uwzględnia wskazania sojuszników, automatycznie przypisuje pozycje rywali i zachowuje plan po rozpoczęciu gry. Nowe małe okno planu na Windows.",
-  "windows_url": "https://github.com/ivaxpl92/draft-master-updates/releases/download/v1.1.4/Draft-Master.exe",
-  "sha256": "a7cd3f56e91b16444b03435fc4d2f0d86460da4715ad047f25d9fe683b139209",
+  "version": "1.1.5",
+  "notes": "Audyt strategii draftu. Pięć głównych planów z pokryciem zadań i wariantami, osobne odpowiedzi na wejścia rywala oraz balans obrażeń oceniany przy ostatnim picku.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.5/Draft-Master.exe",
+  "sha256": "f6bdbf020ec466d675bc75243a5763fdcfa246fb08228a990c8089fad0744fb6",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

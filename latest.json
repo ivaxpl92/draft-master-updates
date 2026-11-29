@@ -1,7 +1,7 @@
 {
-  "version": "1.1.6",
-  "notes": "Osobne punkty za przedłużanie CC i obrażenia po wejściu. Dokładniejsza ocena peelu, disengage’u, strefowania i walki o cele. Kalibracja stałego DPS-u, burstu w jeden cel, burstu obszarowego i pierwszej linii.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.6/Draft-Master.exe",
-  "sha256": "c77aabb9645b1969018db4812c06335809e4bedad5f5ca50a918383b9fdb7eaa",
+  "version": "1.1.7",
+  "notes": "Balans AP i AD oceniany przy ostatnim wolnym picku. Premie i kary wymagają rzeczywistego braku obrażeń we wszystkich legalnych ustawieniach flexa.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.7/Draft-Master.exe",
+  "sha256": "9e30744dccb634ad71877e025d119f7695e292a422871351229bdf866798249d",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

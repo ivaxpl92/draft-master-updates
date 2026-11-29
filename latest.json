@@ -1,7 +1,7 @@
 {
-  "version": "1.1.5",
-  "notes": "Audyt strategii draftu. Pięć głównych planów z pokryciem zadań i wariantami, osobne odpowiedzi na wejścia rywala oraz balans obrażeń oceniany przy ostatnim picku.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.5/Draft-Master.exe",
-  "sha256": "f6bdbf020ec466d675bc75243a5763fdcfa246fb08228a990c8089fad0744fb6",
+  "version": "1.1.6",
+  "notes": "Osobne punkty za przedłużanie CC i obrażenia po wejściu. Dokładniejsza ocena peelu, disengage’u, strefowania i walki o cele. Kalibracja stałego DPS-u, burstu w jeden cel, burstu obszarowego i pierwszej linii.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.6/Draft-Master.exe",
+  "sha256": "c77aabb9645b1969018db4812c06335809e4bedad5f5ca50a918383b9fdb7eaa",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

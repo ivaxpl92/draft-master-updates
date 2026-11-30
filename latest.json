@@ -1,7 +1,7 @@
 {
-  "version": "1.1.8",
-  "notes": "Nowa punktacja kontr: złoto, PD w 14. minucie i WR matchupu po maksymalnie 10 pkt. Support ma mnożnik ×1,5 za złoto i PD. Jedna skala dla wszystkich postaci. Progi w szczegółach matchupu.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.8/Draft-Master.exe",
-  "sha256": "1149a2042ea33d49c3887a8232f3614629b7abf132bdcff3f066f739b70941d7",
+  "version": "1.1.9",
+  "notes": "APC na bocie tylko jako piąty pick przy braku obrażeń AP. Draft uwzględnia twarde CC i stały DPS.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.9/Draft-Master.exe",
+  "sha256": "ede3d73740f986d9e9e5915f523dfc1d6303afe75d7afd1a9441eebbe7b1e92d",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

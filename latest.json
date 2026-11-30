@@ -1,7 +1,7 @@
 {
-  "version": "1.1.7",
-  "notes": "Balans AP i AD oceniany przy ostatnim wolnym picku. Premie i kary wymagają rzeczywistego braku obrażeń we wszystkich legalnych ustawieniach flexa.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.7/Draft-Master.exe",
-  "sha256": "9e30744dccb634ad71877e025d119f7695e292a422871351229bdf866798249d",
+  "version": "1.1.8",
+  "notes": "Nowa punktacja kontr: złoto, PD w 14. minucie i WR matchupu po maksymalnie 10 pkt. Support ma mnożnik ×1,5 za złoto i PD. Jedna skala dla wszystkich postaci. Progi w szczegółach matchupu.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.1.8/Draft-Master.exe",
+  "sha256": "1149a2042ea33d49c3887a8232f3614629b7abf132bdcff3f066f739b70941d7",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

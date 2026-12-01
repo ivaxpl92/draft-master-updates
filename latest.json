@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "notes": "Kafelek Bohaterowie i moja pula, profile według pozycji oraz rekomendacje Live Draftu ograniczone do zapisanej puli.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.2.1/Draft-Master.exe",
-  "sha256": "25975fe85a3ec617e56c9b07ecb8bb3e8ade68a4c731170e9df8cd3c1d610a3c",
+  "version": "1.2.2",
+  "notes": "Pula bohaterów ogranicza sugestie tylko podczas zsynchronizowanego draftu w kliencie LoL. Tryb ręczny korzysta z pełnej listy.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.2.2/Draft-Master.exe",
+  "sha256": "2e44b0e3e7946ac9b36ea5ecc4d79eca57c084cb9863a00e4d4d612fff43c1a4",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

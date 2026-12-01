@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "notes": "Ranking supportów odróżnia pewną inicjację od follow-upu. Poprawiono ocenę Lulu z Samirą i interakcje z Morganą.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.2.0/Draft-Master.exe",
-  "sha256": "3b5c25004e7b7c4f1be00b77147a923c0265bc7ef4511da261c6fed2b3f3ef7d",
+  "version": "1.2.1",
+  "notes": "Kafelek Bohaterowie i moja pula, profile według pozycji oraz rekomendacje Live Draftu ograniczone do zapisanej puli.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.2.1/Draft-Master.exe",
+  "sha256": "25975fe85a3ec617e56c9b07ecb8bb3e8ade68a4c731170e9df8cd3c1d610a3c",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }

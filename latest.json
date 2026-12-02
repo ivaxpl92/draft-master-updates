@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "notes": "Pula bohaterów ogranicza sugestie tylko podczas zsynchronizowanego draftu w kliencie LoL. Tryb ręczny korzysta z pełnej listy.",
-  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.2.2/Draft-Master.exe",
-  "sha256": "2e44b0e3e7946ac9b36ea5ecc4d79eca57c084cb9863a00e4d4d612fff43c1a4",
+  "version": "1.2.3",
+  "notes": "Bot wybiera dozwoloną postać, jeśli ranking zawiedzie podczas draftu Vs AI.",
+  "windows_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/releases/1.2.3/Draft-Master.exe",
+  "sha256": "dedae20ff0d897568c72d9cb7eec094b6eaa574959bc995f4fe9918553fe25e2",
   "html_url": "https://draft-master-ivax.piledminnow2.chatgpt.site/"
 }
